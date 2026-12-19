@@ -3,7 +3,7 @@
 # SPDX-License-Identifier: MIT
 
 name: tls-sslkeylogfile
-version: 0.1.0.0
+version: 0.1.0.1
 synopsis: SSLKEYLOGFILE support for Haskell
 description: See README at <https://github.com/MercuryTechnologies/tls-sslkeylogfile#readme>.
 category: Network
@@ -24,13 +24,13 @@ license: MIT
 tested-with: GHC == { 9.2, 9.4, 9.6, 9.8, 9.10 }
 
 dependencies:
-  - base >= 4.16 && < 4.22
+  - base >= 4.16 && < 4.23
   - crypton-connection
   - crypton-x509-system
   - data-default
   - http-client
   - http-client-tls
-  - tls (>= 1.8 && < 2.0) || (>= 2.0 && < 2.3)
+  - tls (>= 1.8 && < 2.0) || (>= 2.0 && < 2.8)
 
 library:
   source-dirs: src
