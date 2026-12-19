@@ -5,7 +5,7 @@ cabal-version: 3.0
 -- see: https://github.com/sol/hpack
 
 name:           tls-sslkeylogfile
-version:        0.1.0.0
+version:        0.1.0.1
 synopsis:       SSLKEYLOGFILE support for Haskell
 description:    See README at <https://github.com/MercuryTechnologies/tls-sslkeylogfile#readme>.
 category:       Network
@@ -75,13 +75,13 @@ library
       ViewPatterns
   ghc-options: -Weverything -Wno-missing-exported-signatures -Wno-missing-export-lists -Wno-missing-import-lists -Wno-missed-specialisations -Wno-all-missed-specialisations -Wno-unsafe -Wno-missing-local-signatures -Wno-monomorphism-restriction -Wno-missing-safe-haskell-mode -Wno-prepositive-qualified-module -Wno-unused-packages -Wno-missing-kind-signatures -Wno-implicit-prelude
   build-depends:
-      base >=4.16 && <4.22
+      base >=4.16 && <4.23
     , crypton-connection
     , crypton-x509-system
     , data-default
     , http-client
     , http-client-tls
-    , tls >=1.8 && <2.0 || >=2.0 && <2.3
+    , tls >=1.8 && <2.0 || >=2.0 && <2.8
   default-language: Haskell2010
 
 executable keylogfile-demo
@@ -129,14 +129,14 @@ executable keylogfile-demo
       ViewPatterns
   ghc-options: -Weverything -Wno-missing-exported-signatures -Wno-missing-export-lists -Wno-missing-import-lists -Wno-missed-specialisations -Wno-all-missed-specialisations -Wno-unsafe -Wno-missing-local-signatures -Wno-monomorphism-restriction -Wno-missing-safe-haskell-mode -Wno-prepositive-qualified-module -Wno-unused-packages -Wno-missing-kind-signatures -Wno-implicit-prelude
   build-depends:
-      base >=4.16 && <4.22
+      base >=4.16 && <4.23
     , bytestring
     , crypton-connection
     , crypton-x509-system
     , data-default
     , http-client
     , http-client-tls
-    , tls >=1.8 && <2.0 || >=2.0 && <2.3
+    , tls >=1.8 && <2.0 || >=2.0 && <2.8
     , tls-sslkeylogfile
   default-language: Haskell2010
   if !flag(examples)
